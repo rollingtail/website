@@ -1,0 +1,24 @@
+---
+title: RollingTail
+id: index
+---
+
+# RollingTail
+
+RollingTail maintains community platforms that keep Tailscale current.
+
+## What is RollingTail?
+
+RollingTail packages Tailscale for platforms that do not always receive timely community updates. The project tracks upstream Tailscale releases and updates platform repositories through scheduled automation.
+
+## Available platforms
+
+- [Home Assistant](./platforms/home-assistant): run Tailscale as a Home Assistant app.
+
+## How updates work
+
+1. Renovate checks upstream Tailscale releases on a schedule.
+2. When a new version is available, the platform configuration is updated.
+3. The platform's normal build and release process publishes the updated package.
+
+RollingTail is currently in beta. Contributions, bug reports, and documentation improvements are welcome in the [RollingTail GitHub organization](https://github.com/rollingtail).
