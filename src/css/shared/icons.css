@@ -1,0 +1,12 @@
+/* ---------------------------------------------------------------------------
+ * Icons & Logos
+.* ------------------------------------------------------------------------- */
+
+.rt-github-icon {
+  flex-shrink: 0;
+}
+
+html[data-theme='light'] .rt-github-icon--dark,
+html[data-theme='dark'] .rt-github-icon--light {
+  display: none;
+}

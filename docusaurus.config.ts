@@ -61,7 +61,7 @@ const config: Config = {
       title: 'RollingTail',
       logo: {
         alt: 'RollingTail Logo',
-        src: 'img/logo.svg',
+        src: 'img/rollintail/logo.svg',
       },
       items: [
         {
@@ -71,9 +71,14 @@ const config: Config = {
           label: 'Documentation',
         },
         {
-          href: 'https://github.com/rollingtail/website',
-          label: 'GitHub',
+          type: 'html',
           position: 'right',
+          value:
+            '<a class="navbar__link navbar__link--github" href="https://github.com/SzaBee13/double-doors-server" target="_blank" rel="noreferrer" aria-label="RollingTail on GitHub">' +
+            '<img class="rt-github-icon rt-github-icon--light" src="/img/github/GitHub_Invertocat_Black.svg" alt="" width="16" height="16" aria-hidden="true" />' +
+            '<img class="rt-github-icon rt-github-icon--dark" src="/img/github/GitHub_Invertocat_White.svg" alt="" width="16" height="16" aria-hidden="true" />' +
+            '<span>GitHub</span>' +
+            '</a>',
         },
       ],
     },
